@@ -17,9 +17,9 @@ export const Variants = {
             <section class="sb-block">
                 <div class="sb-section-label">Plain card</div>
                 <div style="background: var(--color-brand-surface); border: var(--border-width-hairline) solid var(--color-brand-rule); border-radius: var(--radius-lg); padding: 32px; max-width: 480px;">
-                    <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); text-transform: uppercase; margin-bottom: 12px;">RELEASE · 2026</div>
-                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-brand-white); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Local-first writing studio</div>
-                    <div style="font-family: var(--font-sans); font-size: 14px; color: var(--color-brand-mid); line-height: var(--leading-normal);">A writing environment that respects your files, your workflow, and your authorship. No telemetry. No lock-in.</div>
+                    <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 12px;">RELEASE · 2026</div>
+                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-fg-primary); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Local-first writing studio</div>
+                    <div style="font-family: var(--font-sans); font-size: 14px; color: var(--color-fg-tertiary); line-height: var(--leading-normal);">A writing environment that respects your files, your workflow, and your authorship. No telemetry. No lock-in.</div>
                 </div>
             </section>
 
@@ -27,8 +27,8 @@ export const Variants = {
                 <div class="sb-section-label">Marked card — left bar</div>
                 <div style="background: var(--color-brand-surface); border-radius: var(--radius-lg); border-left: var(--border-width-bar) solid var(--color-brand-red); padding: 32px; max-width: 480px;">
                     <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-red); text-transform: uppercase; margin-bottom: 12px;">CANONICAL REVISION</div>
-                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--color-brand-white); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Chapter 03 — v0.14</div>
-                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-brand-mid); line-height: var(--leading-normal);">Marked as canonical 12 minutes ago. Three earlier revisions exist; this one is the source of truth.</div>
+                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--color-fg-primary); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Chapter 03 — v0.14</div>
+                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-fg-tertiary); line-height: var(--leading-normal);">Marked as canonical 12 minutes ago. Three earlier revisions exist; this one is the source of truth.</div>
                 </div>
                 <p class="sb-annotation">
                     The red left-bar repeats the parent-mark anchor at component scale.<br>
@@ -39,12 +39,12 @@ export const Variants = {
             <section class="sb-block">
                 <div class="sb-section-label">Track card — OffBeat-FM</div>
                 <div style="background: var(--color-brand-surface); border-radius: var(--radius-lg); border-left: var(--border-width-bar) solid var(--color-brand-red); padding: 20px 24px; max-width: 480px; display: flex; align-items: center; gap: 20px;">
-                    <div style="width: 56px; height: 56px; border-radius: var(--radius-sm); background: var(--color-brand-surface2); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.18em; color: var(--color-brand-dim);">COVER</div>
+                    <div style="width: 56px; height: 56px; border-radius: var(--radius-sm); background: var(--color-brand-surface2); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.18em; color: var(--color-fg-tertiary);">COVER</div>
                     <div style="flex: 1; min-width: 0;">
-                        <div style="font-family: var(--font-sans); font-weight: 700; font-size: 14px; color: var(--color-brand-white); margin-bottom: 2px;">Halleluwah</div>
-                        <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-brand-mid);">Can — Tago Mago — 1971</div>
+                        <div style="font-family: var(--font-sans); font-weight: 700; font-size: 14px; color: var(--color-fg-primary); margin-bottom: 2px;">Halleluwah</div>
+                        <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-fg-tertiary);">Can — Tago Mago — 1971</div>
                     </div>
-                    <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: var(--tracking-label); color: var(--color-brand-mid);">18:32</div>
+                    <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: var(--tracking-label); color: var(--color-fg-tertiary);">18:32</div>
                 </div>
             </section>
         </div>
@@ -78,8 +78,8 @@ export const Grid = {
                                 (i) => `
                             <div style="background: var(--color-brand-surface); border-radius: var(--radius-lg); padding: 28px 28px 24px;">
                                 <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-red); text-transform: uppercase; margin-bottom: 16px;">${i.tag}</div>
-                                <div style="font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--color-brand-white); letter-spacing: var(--tracking-heading); line-height: var(--leading-snug); margin-bottom: 16px;">${i.title}</div>
-                                <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-brand-mid); text-transform: uppercase;">${i.meta}</div>
+                                <div style="font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--color-fg-primary); letter-spacing: var(--tracking-heading); line-height: var(--leading-snug); margin-bottom: 16px;">${i.title}</div>
+                                <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-fg-tertiary); text-transform: uppercase;">${i.meta}</div>
                             </div>
                         `,
                             )

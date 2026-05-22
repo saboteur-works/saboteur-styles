@@ -42,7 +42,7 @@ export const Scale = {
                             </div>
                             <div class="sb-spec-sample" style="display: flex; align-items: center; gap: 12px;">
                                 <div style="height: 24px; width: ${s.px}px; background: var(--color-brand-red);"></div>
-                                <span style="font-family: var(--font-mono); font-size: 10px; color: var(--color-brand-mid); letter-spacing: 0.1em;">${s.px}px</span>
+                                <span style="font-family: var(--font-mono); font-size: 10px; color: var(--color-fg-tertiary); letter-spacing: 0.1em;">${s.px}px</span>
                             </div>
                         </div>
                     `,
@@ -72,22 +72,22 @@ export const InContext = {
             <section class="sb-block">
                 <div class="sb-section-label">Cell — padding 6 (24px)</div>
                 <div class="sb-cell" style="border-left: 4px solid var(--color-brand-red);">
-                    <div style="font-family: var(--font-sans); font-weight: 700; font-size: 18px; color: var(--color-brand-white); margin-bottom: 8px;">Cell title</div>
-                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-brand-mid); line-height: 1.6;">Body inside a cell, top margin 2 (8px) below title, container padding 6 (24px).</div>
+                    <div style="font-family: var(--font-sans); font-weight: 700; font-size: 18px; color: var(--color-fg-primary); margin-bottom: 8px;">Cell title</div>
+                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-fg-tertiary); line-height: 1.6;">Body inside a cell, top margin 2 (8px) below title, container padding 6 (24px).</div>
                 </div>
             </section>
 
             <section class="sb-block">
                 <div class="sb-section-label">Card — padding 8 / 10 (32 / 40px)</div>
                 <div class="sb-cell sb-cell--lg" style="border-left: 4px solid var(--color-brand-red);">
-                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 28px; color: var(--color-brand-white); letter-spacing: var(--tracking-heading);">Card heading</div>
-                    <div style="font-family: var(--font-sans); font-size: 14px; color: var(--color-brand-mid); line-height: 1.6; margin-top: 16px;">Larger cells use 40px horizontal padding. Inner items keep 4px-multiple gaps.</div>
+                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 28px; color: var(--color-fg-primary); letter-spacing: var(--tracking-heading);">Card heading</div>
+                    <div style="font-family: var(--font-sans); font-size: 14px; color: var(--color-fg-tertiary); line-height: 1.6; margin-top: 16px;">Larger cells use 40px horizontal padding. Inner items keep 4px-multiple gaps.</div>
                 </div>
             </section>
 
             <section class="sb-block">
                 <div class="sb-section-label">Page — section gaps 16 (64px) → 20 (80px)</div>
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--color-brand-mid); letter-spacing: 0.06em; line-height: 1.9;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--color-fg-tertiary); letter-spacing: 0.06em; line-height: 1.9;">
                     Between blocks within a section: step 12 (48px).<br>
                     Between sections: step 16 (64px) at small viewports, step 20 (80px) at large.<br>
                     Hero top padding: step 20 (80px).

@@ -31,7 +31,7 @@ const FAMILIES = [
         role: "Technical labels. Descriptors. Metadata. Eyebrows.",
         sample: "CREATOR-FIRST SOFTWARE",
         sampleStyle:
-            "font-family: var(--font-mono); font-weight: 400; font-size: 12px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid);",
+            "font-family: var(--font-mono); font-weight: 400; font-size: 12px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary);",
     },
     {
         name: "Serif",
@@ -41,7 +41,7 @@ const FAMILIES = [
         role: "GetWrite editor surface ONLY. Never elsewhere — never marks, nav, or chrome.",
         sample: "The rain had been falling for three days straight.",
         sampleStyle:
-            "font-family: var(--font-serif); font-style: italic; font-size: 16px; line-height: 1.7; color: var(--color-brand-mid);",
+            "font-family: var(--font-serif); font-style: italic; font-size: 16px; line-height: 1.7; color: var(--color-fg-tertiary);",
     },
 ];
 
@@ -117,19 +117,19 @@ const HEADINGS = [
         label: "Body",
         spec: "Plex Sans · 400 · tracking-body · leading-normal",
         sample: "Independent music discovery, pre-algorithm, analog warmth against streaming homogeneity.",
-        style: "font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: var(--leading-normal); color: var(--color-brand-mid);",
+        style: "font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: var(--leading-normal); color: var(--color-fg-tertiary);",
     },
     {
         label: "Label / eyebrow",
         spec: "Plex Mono · 400 · tracking-label-wide · uppercase",
         sample: "CREATOR-FIRST SOFTWARE",
-        style: "font-family: var(--font-mono); font-weight: 400; font-size: 11px; letter-spacing: var(--tracking-label-wide); text-transform: uppercase; color: var(--color-brand-mid);",
+        style: "font-family: var(--font-mono); font-weight: 400; font-size: 11px; letter-spacing: var(--tracking-label-wide); text-transform: uppercase; color: var(--color-fg-tertiary);",
     },
     {
         label: "Micro / metadata",
         spec: "Plex Mono · 400 · tracking-micro",
         sample: "saboteur-labs · v0.6",
-        style: "font-family: var(--font-mono); font-weight: 400; font-size: 10px; letter-spacing: var(--tracking-micro); color: var(--color-brand-dim);",
+        style: "font-family: var(--font-mono); font-weight: 400; font-size: 10px; letter-spacing: var(--tracking-micro); color: var(--color-fg-tertiary);",
     },
 ];
 

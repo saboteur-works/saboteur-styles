@@ -42,7 +42,7 @@ export const All = {
                                 font-size: 11px;
                                 letter-spacing: var(--tracking-label-wide);
                                 text-transform: uppercase;
-                                color: var(--color-brand-white);
+                                color: var(--color-fg-primary);
                                 background: transparent;
                                 border: 0.5px solid var(--color-brand-dim);
                                 padding: 16px 24px;

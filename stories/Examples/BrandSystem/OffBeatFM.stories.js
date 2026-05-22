@@ -6,10 +6,10 @@ const obMark = (size) => {
     const wm = size === "hero" ? "clamp(60px, 9vw, 88px)" : "24px";
     return `
         <div class="sb-mark" style="border-left-width: var(--border-width-mark); padding-left: 24px;">
-            <span style="font-family: var(--font-display); font-weight: 700; font-size: ${wm}; letter-spacing: var(--tracking-wordmark); line-height: 1; color: var(--color-brand-white);">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: ${wm}; letter-spacing: var(--tracking-wordmark); line-height: 1; color: var(--color-fg-primary);">
                 OffBeat<span style="color: var(--color-brand-red); font-weight: 400; font-family: var(--font-mono); letter-spacing: 0.04em; vertical-align: middle; margin-left: 4px; font-size: 0.52em;">FM</span>
             </span>
-            ${size === "hero" ? `<span style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-xl); color: var(--color-brand-mid); border-top: var(--border-width-hairline) solid var(--color-brand-dim); padding-top: 10px; margin-top: 4px;">INDEPENDENT MUSIC DISCOVERY — offbeat-fm.com</span>` : ""}
+            ${size === "hero" ? `<span style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-xl); color: var(--color-fg-tertiary); border-top: var(--border-width-hairline) solid var(--color-brand-dim); padding-top: 10px; margin-top: 4px;">INDEPENDENT MUSIC DISCOVERY — offbeat-fm.com</span>` : ""}
         </div>
     `;
 };

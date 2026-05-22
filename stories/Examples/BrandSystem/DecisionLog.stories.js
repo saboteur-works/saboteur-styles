@@ -27,6 +27,10 @@ const ENTRIES = [
         v: "v0.6",
         note: "Avatar system locked: parent outlined white, labs outlined red, works red fill. <em>OffBeat-FM and GetWrite product identities established.</em> IBM Plex Serif added as fifth type token for GetWrite editor surface only.",
     },
+    {
+        v: "v0.7",
+        note: "<em>Semantic text scale introduced.</em> Four fg-* tokens (primary 17:1, secondary 8.3:1, tertiary 5.5:1, faint 3.5:1) layered on top of the structural palette. brand-mid / brand-dim / brand-rule reclassified as <em>structural-only — never text</em> (they fail WCAG AA on brand-black). All text on dark surfaces now hits at least AA Normal at body sizes.",
+    },
 ];
 
 export const Log = {
@@ -48,7 +52,7 @@ export const Log = {
                         (e) => `
                         <div class="sb-cell" style="padding: 16px 28px; display: flex; gap: 28px; align-items: baseline;">
                             <span style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; color: var(--color-brand-red); width: 48px; flex-shrink: 0;">${e.v}</span>
-                            <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-brand-mid); line-height: 1.7;">${e.note.replace(/<em>/g, '<em style="color: var(--color-brand-white); font-style: normal;">')}</span>
+                            <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 1.7;">${e.note.replace(/<em>/g, '<em style="color: var(--color-fg-primary); font-style: normal;">')}</span>
                         </div>
                     `,
                     ).join("")}
@@ -57,7 +61,7 @@ export const Log = {
 
             <footer class="sb-page-footer">
                 <span>Saboteur LLC — Pre-production</span>
-                <span>Full Brand System v0.6</span>
+                <span>Full Brand System v0.7</span>
             </footer>
         </div>
     `,

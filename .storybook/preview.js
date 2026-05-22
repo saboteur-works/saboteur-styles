@@ -22,6 +22,7 @@ const preview = {
                     [
                         "Overview",
                         "Colors",
+                        "Text",
                         "Typography",
                         "Font Weights",
                         "Letter Spacing",

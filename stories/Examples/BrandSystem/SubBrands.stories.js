@@ -24,12 +24,12 @@ const SUBBRANDS = [
 const subCard = (sb) => `
     <div class="sb-cell sb-cell--lg" style="display: flex; flex-direction: column;">
         <div class="sb-mark sb-mark--bar3" style="margin-bottom: 28px;">
-            <span style="font-family: var(--font-display); font-weight: 700; font-size: 40px; letter-spacing: var(--tracking-heading); line-height: 1; color: var(--color-brand-white);">${sb.name}</span>
-            <span style="font-family: var(--font-sans); font-weight: 700; font-size: 16px; letter-spacing: var(--tracking-label); line-height: 1; color: var(--color-brand-white);">${sb.jp}</span>
-            <span style="font-family: var(--font-mono); font-size: 9px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); border-top: 0.5px solid var(--color-brand-dim); padding-top: 8px; margin-top: 6px;">${sb.desc}</span>
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 40px; letter-spacing: var(--tracking-heading); line-height: 1; color: var(--color-fg-primary);">${sb.name}</span>
+            <span style="font-family: var(--font-sans); font-weight: 700; font-size: 16px; letter-spacing: var(--tracking-label); line-height: 1; color: var(--color-fg-primary);">${sb.jp}</span>
+            <span style="font-family: var(--font-mono); font-size: 9px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); border-top: 0.5px solid var(--color-brand-dim); padding-top: 8px; margin-top: 6px;">${sb.desc}</span>
         </div>
-        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; color: #3e3e3c; line-height: 2; margin-top: auto;">
-            <span style="color: var(--color-brand-mid); display: block; font-size: 11px; margin-bottom: 2px;">${sb.reading}</span>
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; color: var(--color-fg-tertiary); line-height: 2; margin-top: auto;">
+            <span style="color: var(--color-fg-tertiary); display: block; font-size: 11px; margin-bottom: 2px;">${sb.reading}</span>
             ${sb.gloss}<br>
             ${sb.meaning}
         </div>

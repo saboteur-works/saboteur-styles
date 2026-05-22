@@ -57,8 +57,8 @@ export const All = {
                         <div class="sb-cell sb-token">
                             <div style="height: 80px; display: flex; align-items: center;">
                                 <div style="height: 60px; border-left: ${b.value} solid ${b.color}; padding-left: 16px; display: flex; flex-direction: column; justify-content: center; gap: 4px;">
-                                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--color-brand-white); letter-spacing: var(--tracking-heading);">Anchor</div>
-                                    <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.18em; color: var(--color-brand-mid); text-transform: uppercase;">${b.value} bar</div>
+                                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--color-fg-primary); letter-spacing: var(--tracking-heading);">Anchor</div>
+                                    <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.18em; color: var(--color-fg-tertiary); text-transform: uppercase;">${b.value} bar</div>
                                 </div>
                             </div>
                             <div class="sb-token__name">${b.name}</div>

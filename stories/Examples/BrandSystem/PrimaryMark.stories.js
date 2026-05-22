@@ -4,16 +4,16 @@ export default {
 
 const heroMark = `
     <div class="sb-mark" style="border-left-width: var(--border-width-mark); padding-left: 24px;">
-        <span style="font-family: var(--font-display); font-weight: 700; font-size: clamp(72px, 11vw, 108px); letter-spacing: var(--tracking-wordmark); line-height: var(--leading-tight); color: var(--color-brand-white);">SABOTEUR</span>
-        <span style="font-family: var(--font-sans); font-weight: 700; font-size: clamp(24px, 3.8vw, 36px); letter-spacing: var(--tracking-label-wide); line-height: 1; color: var(--color-brand-white);">サボタージ員</span>
-        <span style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-xl); color: var(--color-brand-mid); border-top: var(--border-width-hairline) solid var(--color-brand-dim); padding-top: 10px; margin-top: 4px;">CREATOR-FIRST SOFTWARE — saboteur.works</span>
+        <span style="font-family: var(--font-display); font-weight: 700; font-size: clamp(72px, 11vw, 108px); letter-spacing: var(--tracking-wordmark); line-height: var(--leading-tight); color: var(--color-fg-primary);">SABOTEUR</span>
+        <span style="font-family: var(--font-sans); font-weight: 700; font-size: clamp(24px, 3.8vw, 36px); letter-spacing: var(--tracking-label-wide); line-height: 1; color: var(--color-fg-primary);">サボタージ員</span>
+        <span style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-xl); color: var(--color-fg-tertiary); border-top: var(--border-width-hairline) solid var(--color-brand-dim); padding-top: 10px; margin-top: 4px;">CREATOR-FIRST SOFTWARE — saboteur.works</span>
     </div>
 `;
 
 const smallMark = `
     <div class="sb-mark" style="border-left-width: var(--border-width-mark); padding-left: 24px;">
-        <span style="font-family: var(--font-display); font-weight: 700; font-size: 32px; letter-spacing: var(--tracking-wordmark); line-height: 1; color: var(--color-brand-white);">SABOTEUR</span>
-        <span style="font-family: var(--font-sans); font-weight: 700; font-size: 11px; letter-spacing: 0.12em; line-height: 1; color: var(--color-brand-white);">サボタージ員</span>
+        <span style="font-family: var(--font-display); font-weight: 700; font-size: 32px; letter-spacing: var(--tracking-wordmark); line-height: 1; color: var(--color-fg-primary);">SABOTEUR</span>
+        <span style="font-family: var(--font-sans); font-weight: 700; font-size: 11px; letter-spacing: 0.12em; line-height: 1; color: var(--color-fg-primary);">サボタージ員</span>
     </div>
 `;
 

@@ -28,14 +28,14 @@ const avatar = (variant, size) => {
             <div style="width: ${size.size}px; height: ${size.size}px; border-radius: 50%; background: ${bg}; border: ${border}; display: flex; align-items: center; justify-content: center; overflow: hidden;">
                 <span style="font-family: var(--font-sans); font-weight: 700; font-size: ${size.fontSize}px; line-height: 1; color: ${color};">員</span>
             </div>
-            <span style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em; color: #2a2a28;">${size.size}</span>
+            <span style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em; color: var(--color-fg-tertiary);">${size.size}</span>
         </div>
     `;
 };
 
 const group = (variant, label) => `
     <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label); color: var(--color-brand-mid); text-transform: uppercase;">${label}</div>
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label); color: var(--color-fg-tertiary); text-transform: uppercase;">${label}</div>
         <div style="display: flex; gap: 10px; align-items: flex-end;">
             ${SIZES.map((s) => avatar(variant, s)).join("")}
         </div>

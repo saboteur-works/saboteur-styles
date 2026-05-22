@@ -9,6 +9,10 @@
  *      and should NEVER leak into product styles.
  *
  * Products do NOT import this file. They import saboteur-base.css.
+ *
+ * Text-color convention: every `color:` in this file uses an fg-* token.
+ * brand-mid / brand-dim / brand-rule are reserved for borders and
+ * backgrounds. They fail WCAG contrast against brand-black at body sizes.
  */
 
 @import "tailwindcss";
@@ -20,7 +24,7 @@
 /* ── STORY CANVAS ─────────────────────────────────────────────── */
 .sb-canvas {
     background: var(--color-brand-black);
-    color: var(--color-brand-white);
+    color: var(--color-fg-primary);
     font-family: var(--font-mono);
     padding: 60px 64px 120px;
     max-width: 1100px;
@@ -46,7 +50,7 @@
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: var(--tracking-label-xl);
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     text-transform: uppercase;
     display: flex;
     justify-content: space-between;
@@ -57,7 +61,7 @@
     font-weight: var(--font-weight-bold);
     font-size: 13px;
     letter-spacing: 0.08em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-secondary);
     text-transform: uppercase;
 }
 
@@ -66,7 +70,7 @@
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: var(--tracking-label-xl);
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     text-transform: uppercase;
     margin-bottom: 32px;
     display: flex;
@@ -90,14 +94,14 @@
     font-family: var(--font-mono);
     font-size: 11px;
     letter-spacing: 0.06em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     margin-top: 32px;
     line-height: 1.9;
     border-left: var(--border-width-thin) solid var(--color-brand-dim);
     padding-left: 16px;
 }
 .sb-annotation em {
-    color: var(--color-brand-white);
+    color: var(--color-fg-primary);
     font-style: normal;
 }
 .sb-canvas--light .sb-annotation em,
@@ -147,26 +151,26 @@
     font-family: var(--font-mono);
     font-size: 11px;
     letter-spacing: 0.06em;
-    color: var(--color-brand-white);
+    color: var(--color-fg-primary);
 }
 .sb-token__value {
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.14em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     text-transform: uppercase;
 }
 .sb-token__var {
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.08em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
 }
 .sb-token__role {
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.06em;
-    color: var(--color-brand-dim);
+    color: var(--color-fg-secondary);
     line-height: 1.7;
     margin-top: 2px;
 }
@@ -193,19 +197,19 @@
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.14em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     text-transform: uppercase;
 }
 .sb-spec-meta__detail {
     font-family: var(--font-mono);
     font-size: 9px;
     letter-spacing: 0.1em;
-    color: var(--color-brand-dim);
+    color: var(--color-fg-tertiary);
     line-height: 1.6;
 }
 .sb-spec-sample {
     flex: 1;
-    color: var(--color-brand-white);
+    color: var(--color-fg-primary);
 }
 
 /* ── PARENT/PRODUCT MARK (shared) ─────────────────────────────── */
@@ -229,7 +233,7 @@
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.15em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     display: flex;
     justify-content: space-between;
     text-transform: uppercase;

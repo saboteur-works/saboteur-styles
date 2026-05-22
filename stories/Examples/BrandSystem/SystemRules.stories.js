@@ -27,6 +27,14 @@ const RULES = [
         context: "Type roles",
         body: 'Condensed: wordmarks only. Sans: UI and body. Mono: technical labels. Serif: GetWrite editor surface only.<br><em>Never mix within the same element.</em>',
     },
+    {
+        context: "Text colors",
+        body: 'Every <em>color:</em> on a dark surface uses one of four fg-* tokens (primary, secondary, tertiary, faint). brand-mid / brand-dim / brand-rule are structural — borders, swatches, dividers.<br><em>fg-faint (3.5:1) is AA Large only — never at body sizes.</em>',
+    },
+    {
+        context: "Inverted surfaces",
+        body: 'Saboteur is dark-first. The inverted mark on brand-white uses brand-black for text.<br><em>A full inverted text scale is not yet defined — pending a future iteration.</em>',
+    },
 ];
 
 export const All = {
@@ -47,8 +55,8 @@ export const All = {
                     ${RULES.map(
                         (r) => `
                         <div class="sb-cell">
-                            <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); text-transform: uppercase; margin-bottom: 12px;">${r.context}</div>
-                            <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: #4a4a48; line-height: 1.9;">${r.body.replace(/<em>/g, '<em style="color: var(--color-brand-white); font-style: normal;">')}</div>
+                            <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 12px;">${r.context}</div>
+                            <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 1.9;">${r.body.replace(/<em>/g, '<em style="color: var(--color-fg-primary); font-style: normal;">')}</div>
                         </div>
                     `,
                     ).join("")}

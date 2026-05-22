@@ -19,26 +19,26 @@ export const ProductTempos = {
                 <div class="sb-grid-2">
                     <div class="sb-cell">
                         <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-red); text-transform: uppercase; margin-bottom: 4px;">OffBeat-FM</div>
-                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-brand-dim); margin-bottom: 16px;">Higher frequency · Red is present and active</div>
-                        <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-brand-mid); line-height: 2;">
+                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-fg-tertiary); margin-bottom: 16px;">Higher frequency · Red is present and active</div>
+                        <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 2;">
                             FM suffix (always red)<br>
                             Active nav state<br>
                             Primary CTA fill<br>
                             Track card left-border stripe<br>
                             Artist card left-border accent<br>
-                            <em style="color: var(--color-brand-white); font-style: normal;">Active / selected genre tags</em>
+                            <em style="color: var(--color-fg-primary); font-style: normal;">Active / selected genre tags</em>
                         </div>
                     </div>
                     <div class="sb-cell">
-                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); text-transform: uppercase; margin-bottom: 4px;">GetWrite</div>
-                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-brand-dim); margin-bottom: 16px;">Lower frequency · Red marks position, not action</div>
-                        <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-brand-mid); line-height: 2;">
+                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 4px;">GetWrite</div>
+                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--color-fg-tertiary); margin-bottom: 16px;">Lower frequency · Red marks position, not action</div>
+                        <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 2;">
                             Active file in resource tree<br>
                             Active tab underline<br>
                             Canonical revision badge<br>
                             Text cursor in editor<br>
                             Chapter heading in editor<br>
-                            <em style="color: var(--color-brand-white); font-style: normal;">Active metadata tags</em>
+                            <em style="color: var(--color-fg-primary); font-style: normal;">Active metadata tags</em>
                         </div>
                     </div>
                 </div>

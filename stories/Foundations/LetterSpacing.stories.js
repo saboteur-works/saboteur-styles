@@ -117,7 +117,7 @@ export const All = {
                                 <span class="sb-spec-meta__detail">${t.value}</span>
                                 <span class="sb-spec-meta__detail">${t.role}</span>
                             </div>
-                            <div class="sb-spec-sample" style="font-family: ${t.family}; font-weight: ${t.weight}; font-size: ${t.size}; letter-spacing: ${t.value}; ${t.tw.startsWith("tracking-label") || t.tw === "tracking-micro" ? "text-transform: uppercase; color: var(--color-brand-mid);" : ""}">${t.sample}</div>
+                            <div class="sb-spec-sample" style="font-family: ${t.family}; font-weight: ${t.weight}; font-size: ${t.size}; letter-spacing: ${t.value}; ${t.tw.startsWith("tracking-label") || t.tw === "tracking-micro" ? "text-transform: uppercase; color: var(--color-fg-tertiary);" : ""}">${t.sample}</div>
                         </div>
                     `,
                     ).join("")}

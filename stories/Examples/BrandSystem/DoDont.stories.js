@@ -21,8 +21,8 @@ const DONTS = [
 ];
 
 const item = (text, emphasizeColor) => `
-    <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-brand-mid); line-height: 1.7; padding-left: 14px; position: relative;">
-        <span style="position: absolute; left: 0; color: var(--color-brand-dim);">—</span>
+    <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 1.7; padding-left: 14px; position: relative;">
+        <span style="position: absolute; left: 0; color: var(--color-fg-tertiary);">—</span>
         ${text.replace(/<em>/g, `<em style="color: ${emphasizeColor}; font-style: normal;">`)}
     </div>
 `;
@@ -49,9 +49,9 @@ export const All = {
                         </div>
                     </div>
                     <div class="sb-cell" style="padding: 28px 32px;">
-                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; color: var(--color-brand-dim); text-transform: uppercase; margin-bottom: 20px;">Don't</div>
+                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 20px;">Don't</div>
                         <div style="display: flex; flex-direction: column; gap: 10px;">
-                            ${DONTS.map((t) => item(t, "#4a4a48")).join("")}
+                            ${DONTS.map((t) => item(t, "var(--color-fg-tertiary)")).join("")}
                         </div>
                     </div>
                 </div>

@@ -15,7 +15,7 @@ const COLORS = [
         css: "--color-brand-white",
         tw: "bg-brand-white",
         value: "#F5F4F0",
-        role: "Primary text. Light UI background. Warm — not pure white.",
+        role: "Light UI background. Warm — not pure white. For text, use fg-primary.",
     },
     {
         name: "Signal Red",
@@ -29,21 +29,21 @@ const COLORS = [
         css: "--color-brand-mid",
         tw: "bg-brand-mid",
         value: "#6A6864",
-        role: "Secondary text. Descriptors. Muted labels.",
+        role: "Structural grey. Swatches, decorative. NEVER text — use fg-* (Foundations/Text).",
     },
     {
         name: "Dim",
         css: "--color-brand-dim",
         tw: "bg-brand-dim",
         value: "#2E2E2C",
-        role: "Borders. Rules. Emphasized dividers.",
+        role: "Emphasized borders. NEVER text (1.45:1 on brand-black — invisible).",
     },
     {
         name: "Rule",
         css: "--color-brand-rule",
         tw: "bg-brand-rule",
         value: "#1A1A18",
-        role: "Hairline dividers between dark surfaces.",
+        role: "Hairline dividers between dark surfaces. NEVER text.",
     },
     {
         name: "Surface",
@@ -91,7 +91,10 @@ export const All = {
                     Red is the only chromatic token in the system.<br>
                     <em>Never introduce a new color.</em> Product themes may layer
                     paper/ink for editor surfaces (see GetWrite), but the parent
-                    palette is closed.
+                    palette is closed.<br><br>
+                    These tokens are <em>structural</em> — they belong on
+                    backgrounds, borders, and swatches. For <em>color: …</em> on text,
+                    use the four <em>fg-*</em> tokens in <em>Foundations / Text</em>.
                 </p>
             </section>
         </div>
@@ -112,7 +115,7 @@ export const AccentOnly = {
 
             <section class="sb-block">
                 <div class="sb-section-label">Where red appears</div>
-                <ul style="font-family: var(--font-mono); font-size: 12px; line-height: 2; color: var(--color-brand-mid); letter-spacing: 0.06em;">
+                <ul style="font-family: var(--font-mono); font-size: 12px; line-height: 2; color: var(--color-fg-tertiary); letter-spacing: 0.06em;">
                     <li>— The vertical bar in every brand mark</li>
                     <li>— The "FM" suffix in OffBeat-FM (always — even when inverted)</li>
                     <li>— Active nav state, primary CTAs (OffBeat-FM tempo)</li>

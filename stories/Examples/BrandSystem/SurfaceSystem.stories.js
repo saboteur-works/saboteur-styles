@@ -5,19 +5,19 @@ export default {
 const RULES = [
     {
         context: "Editor surface",
-        body: 'Warm paper #F0EDE6 (light) · Near-black #1C1C1A (dark).<br><em style="color: var(--color-brand-white); font-style: normal;">Always warmer than the surrounding chrome.</em>',
+        body: 'Warm paper #F0EDE6 (light) · Near-black #1C1C1A (dark).<br><em style="color: var(--color-fg-primary); font-style: normal;">Always warmer than the surrounding chrome.</em>',
     },
     {
         context: "UI chrome",
-        body: 'System black/white. IBM Plex Sans for all navigation and labels.<br><em style="color: var(--color-brand-white); font-style: normal;">Never serif outside the editor surface.</em>',
+        body: 'System black/white. IBM Plex Sans for all navigation and labels.<br><em style="color: var(--color-fg-primary); font-style: normal;">Never serif outside the editor surface.</em>',
     },
     {
         context: "Editor typography",
-        body: 'IBM Plex Serif as default editor font. User may change.<br><em style="color: var(--color-brand-white); font-style: normal;">Brand chrome stays IBM Plex Sans regardless.</em>',
+        body: 'IBM Plex Serif as default editor font. User may change.<br><em style="color: var(--color-fg-primary); font-style: normal;">Brand chrome stays IBM Plex Sans regardless.</em>',
     },
     {
         context: "Cursor",
-        body: 'Signal red (#D44040). The most intimate use of the brand color — marks exactly where the writer is.<br><em style="color: var(--color-brand-white); font-style: normal;">Appears nowhere else on the editor surface.</em>',
+        body: 'Signal red (#D44040). The most intimate use of the brand color — marks exactly where the writer is.<br><em style="color: var(--color-fg-primary); font-style: normal;">Appears nowhere else on the editor surface.</em>',
     },
 ];
 
@@ -39,8 +39,8 @@ export const Rules = {
                     ${RULES.map(
                         (r) => `
                         <div class="sb-cell">
-                            <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); text-transform: uppercase; margin-bottom: 12px;">${r.context}</div>
-                            <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: #4a4a48; line-height: 1.9;">${r.body}</div>
+                            <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 12px;">${r.context}</div>
+                            <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 1.9;">${r.body}</div>
                         </div>
                     `,
                     ).join("")}
@@ -51,11 +51,11 @@ export const Rules = {
                 <div class="sb-section-label">Live demo — editor surface vs chrome</div>
                 <div style="display: grid; grid-template-columns: 200px 1fr; gap: 2px;">
                     <div class="sb-cell" style="padding: 32px 24px;">
-                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-brand-mid); text-transform: uppercase; margin-bottom: 16px;">Resource tree</div>
-                        <div style="font-family: var(--font-sans); font-size: 13px; line-height: 2; color: var(--color-brand-mid);">
+                        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 16px;">Resource tree</div>
+                        <div style="font-family: var(--font-sans); font-size: 13px; line-height: 2; color: var(--color-fg-tertiary);">
                             chapter-01.md<br>
                             chapter-02.md<br>
-                            <span style="color: var(--color-brand-white); border-left: 2px solid var(--color-brand-red); padding-left: 8px; margin-left: -10px;">chapter-03.md</span><br>
+                            <span style="color: var(--color-fg-primary); border-left: 2px solid var(--color-brand-red); padding-left: 8px; margin-left: -10px;">chapter-03.md</span><br>
                             notes.md
                         </div>
                     </div>

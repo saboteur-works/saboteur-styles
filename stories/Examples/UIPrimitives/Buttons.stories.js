@@ -29,9 +29,9 @@ export const Variants = {
             <section class="sb-block">
                 <div class="sb-section-label">Variants</div>
                 <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white);">Primary action</button>
-                    <button style="${BTN_BASE} background: transparent; color: var(--color-brand-white); border-color: var(--color-brand-dim);">Secondary action</button>
-                    <button style="${BTN_BASE} background: transparent; color: var(--color-brand-mid); border-color: transparent;">Tertiary action</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary);">Primary action</button>
+                    <button style="${BTN_BASE} background: transparent; color: var(--color-fg-primary); border-color: var(--color-fg-tertiary);">Secondary action</button>
+                    <button style="${BTN_BASE} background: transparent; color: var(--color-fg-tertiary); border-color: transparent;">Tertiary action</button>
                 </div>
                 <p class="sb-annotation">
                     Primary is solid red. Secondary is a hairline outline. Tertiary has no chrome — it's just a labelled link.<br>
@@ -42,19 +42,19 @@ export const Variants = {
             <section class="sb-block">
                 <div class="sb-section-label">Sizes</div>
                 <div style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white); padding: 8px 16px; font-size: 10px;">Small</button>
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white);">Default</button>
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white); padding: 16px 32px; font-size: 12px;">Large</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary); padding: 8px 16px; font-size: 10px;">Small</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary);">Default</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary); padding: 16px 32px; font-size: 12px;">Large</button>
                 </div>
             </section>
 
             <section class="sb-block">
                 <div class="sb-section-label">States</div>
                 <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white);">Default</button>
-                    <button style="${BTN_BASE} background: #c33838; color: var(--color-brand-white);">Hover</button>
-                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white); outline: 2px solid var(--color-brand-white); outline-offset: 2px;">Focus</button>
-                    <button style="${BTN_BASE} background: var(--color-brand-dim); color: var(--color-brand-mid); cursor: not-allowed;" disabled>Disabled</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary);">Default</button>
+                    <button style="${BTN_BASE} background: #c33838; color: var(--color-fg-primary);">Hover</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary); outline: 2px solid var(--color-brand-white); outline-offset: 2px;">Focus</button>
+                    <button style="${BTN_BASE} background: var(--color-brand-dim); color: var(--color-fg-tertiary); cursor: not-allowed;" disabled>Disabled</button>
                 </div>
                 <p class="sb-annotation">
                     Hover darkens the fill ~6%. Focus uses an offset white outline — never a glow.<br>
@@ -80,11 +80,11 @@ export const ProductContext = {
             <section class="sb-block">
                 <div class="sb-section-label">OffBeat-FM — red is action</div>
                 <div class="sb-cell sb-cell--lg">
-                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-brand-white); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Krautrock in 4/4</div>
-                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-brand-mid); margin-bottom: 24px;">14 tracks · curated by Hellmut Hattler</div>
+                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-fg-primary); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Krautrock in 4/4</div>
+                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-fg-tertiary); margin-bottom: 24px;">14 tracks · curated by Hellmut Hattler</div>
                     <div style="display: flex; gap: 12px;">
-                        <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-brand-white);">▶ Play</button>
-                        <button style="${BTN_BASE} background: transparent; color: var(--color-brand-white); border-color: var(--color-brand-dim);">+ Save</button>
+                        <button style="${BTN_BASE} background: var(--color-brand-red); color: var(--color-fg-primary);">▶ Play</button>
+                        <button style="${BTN_BASE} background: transparent; color: var(--color-fg-primary); border-color: var(--color-fg-tertiary);">+ Save</button>
                     </div>
                 </div>
             </section>
@@ -92,11 +92,11 @@ export const ProductContext = {
             <section class="sb-block">
                 <div class="sb-section-label">GetWrite — red is position, not action</div>
                 <div class="sb-cell sb-cell--lg">
-                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-brand-white); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Publish chapter 3</div>
-                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-brand-mid); margin-bottom: 24px;">Sends to your configured publish target. Cannot be undone.</div>
+                    <div style="font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--color-fg-primary); margin-bottom: 8px; letter-spacing: var(--tracking-heading);">Publish chapter 3</div>
+                    <div style="font-family: var(--font-sans); font-size: 13px; color: var(--color-fg-tertiary); margin-bottom: 24px;">Sends to your configured publish target. Cannot be undone.</div>
                     <div style="display: flex; gap: 12px;">
-                        <button style="${BTN_BASE} background: transparent; color: var(--color-brand-white); border-color: var(--color-brand-white);">Publish</button>
-                        <button style="${BTN_BASE} background: transparent; color: var(--color-brand-mid); border-color: transparent;">Cancel</button>
+                        <button style="${BTN_BASE} background: transparent; color: var(--color-fg-primary); border-color: var(--color-fg-primary);">Publish</button>
+                        <button style="${BTN_BASE} background: transparent; color: var(--color-fg-tertiary); border-color: transparent;">Cancel</button>
                     </div>
                 </div>
                 <p class="sb-annotation">

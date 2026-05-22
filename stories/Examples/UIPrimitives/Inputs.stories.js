@@ -8,7 +8,7 @@ const LABEL = `
     font-size: 10px;
     letter-spacing: var(--tracking-label);
     text-transform: uppercase;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     margin-bottom: 8px;
 `;
 
@@ -18,7 +18,7 @@ const INPUT = `
     border: var(--border-width-hairline) solid var(--color-brand-dim);
     border-radius: var(--radius-md);
     padding: 12px 16px;
-    color: var(--color-brand-white);
+    color: var(--color-fg-primary);
     font-family: var(--font-sans);
     font-size: 14px;
     transition: var(--transition-fast);
@@ -30,7 +30,7 @@ const HELP = `
     font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 0.06em;
-    color: var(--color-brand-mid);
+    color: var(--color-fg-tertiary);
     margin-top: 8px;
     line-height: 1.7;
 `;
@@ -70,7 +70,7 @@ export const Variants = {
             <section class="sb-block" style="max-width: 480px;">
                 <div class="sb-section-label">Disabled</div>
                 <label style="${LABEL}">Project name</label>
-                <input type="text" value="quiet-places" disabled style="${INPUT} color: var(--color-brand-mid); background: var(--color-brand-surface); border-color: var(--color-brand-rule);" />
+                <input type="text" value="quiet-places" disabled style="${INPUT} color: var(--color-fg-tertiary); background: var(--color-brand-surface); border-color: var(--color-brand-rule);" />
             </section>
 
             <section class="sb-block" style="max-width: 480px;">
@@ -82,7 +82,7 @@ export const Variants = {
             <section class="sb-block" style="max-width: 480px;">
                 <div class="sb-section-label">Search</div>
                 <div style="position: relative;">
-                    <span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-family: var(--font-mono); font-size: 12px; color: var(--color-brand-mid);">⌕</span>
+                    <span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-family: var(--font-mono); font-size: 12px; color: var(--color-fg-tertiary);">⌕</span>
                     <input type="search" placeholder="Search tracks, artists, mixtapes" style="${INPUT} padding-left: 40px;" />
                 </div>
                 <p class="sb-annotation">
