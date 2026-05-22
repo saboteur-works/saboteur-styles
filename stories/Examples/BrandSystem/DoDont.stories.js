@@ -4,8 +4,7 @@ export default {
 
 const DOS = [
     "Use <em>red in the bar</em> as the structural anchor across all marks",
-    "Keep <em>FM red</em> in OffBeat-FM regardless of background",
-    "Use <em>warm paper surfaces</em> in GetWrite editor — never pure white",
+    "Keep <em>FM red</em> in product marks regardless of background — chromatic elements never invert",
     "Treat <em>products as siblings</em> — same DNA, distinct personalities",
     "Let <em>red frequency vary</em> by product — same token, different tempos",
     "Use <em>#F5F4F0</em> not #FFFFFF. Warmth is intentional throughout.",
@@ -14,8 +13,7 @@ const DOS = [
 const DONTS = [
     "<em>Don't use browser blue</em> for interactive elements — it has no place in this system",
     "<em>Don't use serif type</em> outside the GetWrite editor surface",
-    "<em>Don't flood red</em> in GetWrite — it should feel like a marker, not a CTA",
-    "<em>Don't use stock photography</em> that reads as 'music generally' for OffBeat-FM",
+    "<em>Don't introduce new chromatic colors</em> in product themes — the palette is closed",
     "<em>Don't use gradients</em> as decoration — surfaces are flat",
     "<em>Don't center marks by default</em> — left-align is primary in all contexts",
 ];

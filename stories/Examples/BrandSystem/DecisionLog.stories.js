@@ -40,7 +40,7 @@ export const Log = {
             <header class="sb-page-header">
                 <div class="sb-eyebrow">
                     <span>Brand System · Decision Log</span>
-                    <span>v0.1 → v0.6</span>
+                    <span>v0.1 → v0.7</span>
                 </div>
                 <div class="sb-page-title">What changed, and when. Decisions are locked at each version.</div>
             </header>
