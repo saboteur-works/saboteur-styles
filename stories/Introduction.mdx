@@ -1,0 +1,57 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Introduction" />
+
+# Saboteur Styles
+
+The source of truth for styling Saboteur web products (saboteur.works, OffBeat-FM,
+GetWrite, SAB/labs, SAB/works). This Storybook is the canonical visual reference.
+
+## What lives here
+
+- **`styles/saboteur-base.css`** — Tailwind v4 `@theme` tokens. Every product imports this
+  file. Product-specific themes layer on top of it; they never redefine what is already
+  defined here.
+- **`references/saboteur-brand-system-v06.html`** — The locked v0.6 brand system that
+  the Storybook mirrors. Treat the Storybook as the live, navigable form of that
+  document.
+- **Foundations stories** — Every token in `saboteur-base.css` displayed for quick
+  reference. Open these when you need to pick a color, weight, tracking, radius, etc.
+- **Examples stories** — Tokens applied in real contexts: brand marks, sub-brands,
+  product identities, do/don't rules, UI primitives. Open these to see how the
+  tokens are intended to be combined.
+
+## For humans
+
+Use the left sidebar. The **Foundations** section answers "what tokens exist." The
+**Examples** section answers "how do they go together."
+
+## For AI agents
+
+When generating or reviewing styles for a Saboteur product:
+
+1. Read `styles/saboteur-base.css` first — that is the authoritative token list.
+2. Use the `Foundations` stories to confirm a token's intended role.
+3. Use the `Examples / Brand System` stories to confirm correct composition of marks,
+   sub-brands, and product identities — these decisions are locked.
+4. Use the `Examples / UI Primitives` stories as reference patterns for buttons,
+   cards, inputs, badges, and navigation built from the brand tokens.
+5. Never introduce a color, font, radius, or spacing value that is not represented in
+   `saboteur-base.css`. If a product needs one, it lives in that product's theme file
+   — not here.
+
+## Consuming `saboteur-base.css` in a product
+
+```css
+@import "saboteur-base.css";
+@import "product-specific-theme.css";
+```
+
+Tokens are available as Tailwind v4 utilities (`bg-brand-red`, `font-display`,
+`tracking-wordmark`, `rounded-lg`, etc.) and as raw CSS custom properties
+(`var(--color-brand-red)`).
+
+## Versioning
+
+This Storybook tracks v0.6 of the Saboteur brand system. The decision log
+(Examples / Brand System / Decision Log) records what changed at each version.
