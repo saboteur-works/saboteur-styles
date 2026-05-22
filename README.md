@@ -10,6 +10,12 @@ repository as the source of truth for brand tokens and visual composition.
 styles/
   saboteur-base.css     # Tailwind v4 @theme tokens. Every product imports this.
   storybook.css         # Storybook-only entrypoint (imports tailwind + base).
+docs/
+  tokens.md             # Complete token reference (all values, Tailwind utilities, roles).
+  color-rules.md        # Structural vs text token split, WCAG rules, Signal Red constraints.
+  typography-rules.md   # Typeface assignments, weights, tracking, forbidden combos.
+  mark-usage.md         # Mark specs and usage rules for all marks and avatars.
+  products.md           # Per-product guidance and theme file conventions.
 references/
   saboteur-brand-system-v06.html   # The locked v0.6 brand system spec.
 stories/                # Storybook content (Foundations + Examples).
@@ -57,16 +63,22 @@ already there. If GetWrite needs `--color-getwrite-paper`, it lives in
 
 ## For AI agents
 
-When generating or reviewing styles for a Saboteur product:
+Read the `docs/` folder first — it contains hard guidance written for machine consumption:
 
-1. Read `styles/saboteur-base.css` — that file lists every legal token.
-2. Confirm intended role in the corresponding Foundations story.
-3. Confirm correct composition (marks, sub-brands, product identities) in
-   Examples / Brand System — those decisions are locked at v0.6.
-4. Reference Examples / UI Primitives for buttons, cards, inputs, badges, and
-   navigation patterns built from the brand tokens.
-5. Never introduce a color, font, weight, radius, or spacing value that is not
-   represented in `saboteur-base.css`. New tokens go in a product theme file.
+- `docs/tokens.md` — every token with value, Tailwind utility, and role.
+- `docs/color-rules.md` — structural vs text token split, WCAG requirements, what is forbidden.
+- `docs/typography-rules.md` — which typeface for which context, forbidden combos.
+- `docs/mark-usage.md` — exact specs for every mark variant and the avatar system.
+- `docs/products.md` — per-product constraints and how to write a product theme file.
+
+Then, if you need visual confirmation:
+1. `styles/saboteur-base.css` — the canonical token source.
+2. Storybook `Foundations/` — every token rendered.
+3. Storybook `Examples/Brand System/` — locked composition decisions.
+4. Storybook `Examples/UI Primitives/` — buttons, cards, inputs, badges, navigation.
+
+Never introduce a color, font, weight, radius, or spacing value not in `saboteur-base.css`.
+New tokens belong in a product theme file, not in the base.
 
 ## Versioning
 
