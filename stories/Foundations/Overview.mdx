@@ -1,0 +1,40 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Foundations/Overview" />
+
+# Foundations
+
+Every brand token defined in `styles/saboteur-base.css`, displayed in one place.
+
+Each Foundations story shows three things for every token:
+
+- **Token name** — the `--css-variable-name` and the Tailwind utility it generates.
+- **Value** — the literal value (hex, px, rem, em, ms).
+- **Role** — what the token is for. Tokens have a single intended role; using
+  one outside that role is a brand violation.
+
+## Categories
+
+- **Colors** — eight structural surface tokens. Backgrounds, borders, swatches.
+- **Text** — four `fg-*` tokens, the only legal text colors on dark surfaces.
+  Every token has a documented WCAG contrast ratio against brand-black.
+- **Typography** — four font families (Plex Sans Condensed, Sans, Mono, Serif).
+- **Font Weights** — regular / medium / bold.
+- **Letter Spacing** — eight tracking values from `-0.04em` to `0.22em`.
+- **Spacing** — 4px base unit, eleven steps.
+- **Radii** — four corner radii (sm / md / lg / xl).
+- **Borders** — four widths (hairline / thin / bar / mark).
+- **Line Height** — five leadings (tight → editorial).
+- **Transitions** — two timings (fast / normal).
+
+## Color vs. Text
+
+The two are separate token families on purpose:
+
+- Setting `background-color` or `border-color`? Use a **Color** token
+  (`brand-black`, `brand-mid`, `brand-dim`, etc).
+- Setting `color` on text? Use a **Text** token (`fg-primary`, `fg-secondary`,
+  `fg-tertiary`, `fg-faint`).
+
+Using `brand-mid`, `brand-dim`, or `brand-rule` as a text color will fail WCAG
+contrast and produce illegible UI on dark surfaces.
