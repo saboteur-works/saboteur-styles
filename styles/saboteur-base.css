@@ -38,6 +38,19 @@
     --color-fg-tertiary: #888680; /* text-fg-tertiary  | 5.5:1 — AA Normal. Captions, eyebrows, small mono metadata. */
     --color-fg-faint: #6a6864; /* text-fg-faint     | 3.5:1 — AA Large ONLY. Use at ≥14pt bold or ≥18pt regular. */
 
+    /* ── BRAND FOREGROUND — INVERTED (TEXT ON LIGHT SURFACES) ──
+     * The only legal `color:` values on brand-white and other light surfaces.
+     * Contrast ratios documented against brand-white (#F5F4F0).
+     *
+     * fg-inv-primary shares its value with brand-black — same situation as
+     * fg-primary sharing its value with brand-white. Two tokens, one value;
+     * the semantic role is what distinguishes them.
+     */
+    --color-fg-inv-primary: #0a0a0a; /* text-fg-inv-primary   | 18:1 — AAA. Headings, primary body on light surfaces. */
+    --color-fg-inv-secondary: #4c4a47; /* text-fg-inv-secondary | 8.0:1 — AA Normal+. Default body, labels on light surfaces. */
+    --color-fg-inv-tertiary: #636160; /* text-fg-inv-tertiary  | 5.6:1 — AA Normal. Captions, metadata on light surfaces. */
+    --color-fg-inv-faint: #83817b; /* text-fg-inv-faint     | 3.5:1 — AA Large ONLY. Use at ≥14pt bold or ≥18pt regular. */
+
     /* ── BRAND TYPOGRAPHY ── */
     --font-display:
         "IBM Plex Sans Condensed", sans-serif; /* Wordmarks, major headings */

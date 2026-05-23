@@ -225,6 +225,51 @@
     padding-left: 18px;
 }
 
+/* ── LIGHT CANVAS OVERRIDES ───────────────────────────────────── */
+/*
+ * The dark fg-* tokens are unsafe on brand-white — fg-secondary is 2.2:1
+ * and fg-primary is near-invisible. These overrides wire up the fg-inv-*
+ * tokens for every sb-* chrome element when inside sb-canvas--light.
+ *
+ * Border values (#d0cec8, #eceae3) are stopgaps pending a system-level
+ * light structural token family.
+ */
+.sb-canvas--light .sb-page-header {
+    border-color: #d0cec8;
+}
+.sb-canvas--light .sb-eyebrow {
+    color: var(--color-fg-inv-tertiary);
+}
+.sb-canvas--light .sb-page-title {
+    color: var(--color-fg-inv-tertiary);
+}
+.sb-canvas--light .sb-section-label {
+    color: var(--color-fg-inv-tertiary);
+}
+.sb-canvas--light .sb-section-label::after {
+    background: #d0cec8;
+}
+.sb-canvas--light .sb-annotation {
+    color: var(--color-fg-inv-tertiary);
+    border-color: #d0cec8;
+}
+.sb-canvas--light .sb-annotation em {
+    color: var(--color-fg-inv-primary);
+}
+.sb-canvas--light .sb-cell {
+    background: #eceae3;
+}
+.sb-canvas--light .sb-spec-row {
+    background: #eceae3;
+}
+.sb-canvas--light .sb-spec-meta__name,
+.sb-canvas--light .sb-spec-meta__detail {
+    color: var(--color-fg-inv-tertiary);
+}
+.sb-canvas--light .sb-spec-sample {
+    color: var(--color-fg-inv-primary);
+}
+
 /* ── PAGE FOOTER ──────────────────────────────────────────────── */
 .sb-page-footer {
     border-top: var(--border-width-hairline) solid var(--color-brand-rule);

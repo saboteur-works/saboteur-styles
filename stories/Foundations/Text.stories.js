@@ -113,8 +113,8 @@ export const Scale = {
                     <div class="sb-cell">
                         <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-label-wide); color: var(--color-fg-tertiary); text-transform: uppercase; margin-bottom: 12px;">Inverted (on brand-white)</div>
                         <div style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--color-fg-tertiary); line-height: 1.9;">
-                            Saboteur is dark-first; a full inverted text scale is not yet defined.<br>
-                            <em style="color: var(--color-fg-primary); font-style: normal;">When text appears on brand-white, use brand-black for primary and avoid greys until the scale is locked.</em>
+                            Use <em style="color: var(--color-fg-primary); font-style: normal;">fg-inv-*</em> tokens — same roles, same WCAG tiers, calibrated against brand-white.<br>
+                            See <em style="color: var(--color-fg-primary); font-style: normal;">Foundations / Colors / Light surface</em>.
                         </div>
                     </div>
                 </div>
