@@ -37,6 +37,20 @@ The **only** legal values for `color:` on dark surfaces (`brand-black`, `brand-s
 
 ---
 
+## Interactive States
+
+Semantic tokens for hover, focus, and active states. Use these instead of structural `brand-*` tokens when the intent is interactive behavior.
+
+| Token | CSS Variable | Tailwind | Value | Role |
+|-------|-------------|----------|-------|------|
+| Interactive | `--color-interactive` | `bg-interactive / text-interactive / border-interactive` | `#D44040` | Focus rings, active indicators, primary CTAs. Semantic alias for brand-red. |
+| Surface Hover | `--color-surface-hover` | `bg-surface-hover` | `#111110` | Hover background for interactive elements on brand-black. |
+| Surface Active | `--color-surface-active` | `bg-surface-active` | `#161614` | Active/pressed background for interactive elements on brand-black. |
+
+Disabled state is not a token — use `opacity: 0.4` on the element. See `docs/color-rules.md` for the full interactive state rules.
+
+---
+
 ## Typography — Font Families
 
 | Token | CSS Variable | Tailwind | Font | Role |

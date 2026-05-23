@@ -51,6 +51,14 @@
     --color-fg-inv-tertiary: #636160; /* text-fg-inv-tertiary  | 5.6:1 — AA Normal. Captions, metadata on light surfaces. */
     --color-fg-inv-faint: #83817b; /* text-fg-inv-faint     | 3.5:1 — AA Large ONLY. Use at ≥14pt bold or ≥18pt regular. */
 
+    /* ── BRAND INTERACTIVE ──
+     * Semantic tokens for interactive states. These describe behavior, not structure.
+     * Use these tokens instead of brand-* structural tokens when expressing interaction.
+     */
+    --color-interactive: #d44040; /* bg-interactive    | Focus rings, active indicators, primary CTAs. Semantic alias for brand-red in interaction contexts. */
+    --color-surface-hover: #111110; /* bg-surface-hover  | Hover state bg for interactive elements on brand-black. Shares value with brand-surface today. */
+    --color-surface-active: #161614; /* bg-surface-active | Active/pressed bg for interactive elements on brand-black. Shares value with brand-surface2 today. */
+
     /* ── BRAND TYPOGRAPHY ── */
     --font-display:
         "IBM Plex Sans Condensed", sans-serif; /* Wordmarks, major headings */

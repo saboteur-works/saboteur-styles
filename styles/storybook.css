@@ -270,6 +270,146 @@
     color: var(--color-fg-inv-primary);
 }
 
+/* ── INTERACTIVE DEMO PRIMITIVES ─────────────────────────────────
+ * Used only in Foundations/Interactive stories. These approximate
+ * how products implement the interactive state tokens. Not prescriptive
+ * component definitions — demonstration only.
+ */
+
+.sb-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast),
+        opacity var(--transition-fast);
+}
+.sb-btn:focus-visible {
+    outline: 2px solid var(--color-interactive);
+    outline-offset: 2px;
+}
+.sb-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Ghost — for elements resting on brand-black */
+.sb-btn--ghost {
+    background: transparent;
+    border: 0.5px solid var(--color-brand-dim);
+    color: var(--color-fg-secondary);
+}
+.sb-btn--ghost:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-brand-mid);
+    color: var(--color-fg-primary);
+}
+.sb-btn--ghost:active {
+    background: var(--color-surface-active);
+}
+
+/* Surface — for elements resting on brand-surface (inside a card) */
+.sb-btn--surface {
+    background: var(--color-brand-surface);
+    border: 0.5px solid var(--color-brand-dim);
+    color: var(--color-fg-secondary);
+}
+.sb-btn--surface:hover {
+    background: var(--color-brand-surface2);
+    border-color: var(--color-brand-mid);
+    color: var(--color-fg-primary);
+}
+.sb-btn--surface:active {
+    opacity: 0.8;
+}
+
+/* Primary CTA — interactive red fill */
+.sb-btn--primary {
+    background: var(--color-interactive);
+    color: var(--color-fg-primary);
+}
+.sb-btn--primary:hover {
+    opacity: 0.88;
+}
+.sb-btn--primary:active {
+    opacity: 0.72;
+}
+
+/* Row — a full-width clickable list item */
+.sb-row-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 28px;
+    border: none;
+    border-bottom: 0.5px solid var(--color-brand-rule);
+    background: transparent;
+    color: var(--color-fg-secondary);
+    font-family: inherit;
+    cursor: pointer;
+    text-align: left;
+    outline: none;
+    transition: background var(--transition-fast);
+    box-sizing: border-box;
+}
+.sb-row-btn:hover {
+    background: var(--color-surface-hover);
+}
+.sb-row-btn:active {
+    background: var(--color-surface-active);
+}
+.sb-row-btn:focus-visible {
+    outline: 2px solid var(--color-interactive);
+    outline-offset: -2px;
+}
+.sb-row-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Input */
+.sb-input {
+    width: 100%;
+    background: var(--color-brand-surface);
+    border: 0.5px solid var(--color-brand-dim);
+    color: var(--color-fg-secondary);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    padding: 12px 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+.sb-input:hover {
+    border-color: var(--color-brand-mid);
+}
+.sb-input:focus {
+    border-color: var(--color-interactive);
+    outline: 1px solid var(--color-interactive);
+    outline-offset: -1px;
+    color: var(--color-fg-primary);
+}
+.sb-input::placeholder {
+    color: var(--color-fg-faint);
+}
+.sb-input:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
 /* ── PAGE FOOTER ──────────────────────────────────────────────── */
 .sb-page-footer {
     border-top: var(--border-width-hairline) solid var(--color-brand-rule);

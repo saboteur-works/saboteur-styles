@@ -51,6 +51,35 @@ Red is the only chromatic token. Do not introduce another chromatic color.
 
 ---
 
+## Interactive states
+
+Three semantic tokens cover the common interactive state patterns. Use these instead of `brand-*` structural tokens when expressing interaction intent.
+
+| State | Token | Value |
+|-------|-------|-------|
+| Accent / focus / CTA | `--color-interactive` | `#D44040` |
+| Hover background | `--color-surface-hover` | `#111110` |
+| Active/pressed background | `--color-surface-active` | `#161614` |
+
+**`--color-interactive`** is a semantic alias for `brand-red`. Using it instead of `brand-red` directly signals intent — a future reader knows this value drives an interactive affordance, not a structural element.
+
+**Focus ring implementation:**
+```css
+:focus-visible {
+    outline: 2px solid var(--color-interactive);
+    outline-offset: 2px;
+}
+```
+Use `:focus-visible`, not `:focus` — keyboard users see the ring; mouse users do not.
+
+**Surface hover/active** apply to interactive elements on `brand-black`. For elements already on `brand-surface`, hover lifts to `brand-surface2` — the structural step convention applies without a new token. No base token is defined for hover at `brand-surface2` depth; products define this locally.
+
+**Disabled state** is not a color token. Apply `opacity: 0.4` to the entire element. This works across all surface contexts without additional tokens. Add `pointer-events: none` in implementation.
+
+**Transitions** — always pair interactive state changes with `var(--transition-fast)` (150ms ease) for color, background, border, and opacity. Never transition layout properties on hover.
+
+---
+
 ## Light surface (inverted)
 
 Saboteur is dark-first. A full inverted text scale is not yet defined.
